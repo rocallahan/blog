@@ -55,6 +55,10 @@ It's also valid to think that if problems like climate change or human fertility
 
 I'm not saying we should stop worrying about those problems altogether, but that we need to be humble about the increasing uncertainty here and increase the weight we place on more immediate problems.
 
+# Defiance
+
+Having said that, I agree with the classic [C. S. Lewis quote about living under the shadow of nuclear war](https://feld.com/archives/2020/03/wise-words-from-c-s-lewis-in-1948/). It is important for our physical and spiritual survival that we continue to live human lives as much as we can. I particularly admire my friends who are having babies right now; we have no idea what kind of world those children will grow up in, but bringing them into the world is an act of hope and defiance that should inspire us all.
+
 # Identity
 
 A lot of us have built our sense of self-worth in large part on being particularly good at our jobs. That's breaking down now for me, when AI can do most of what I was exceptional at (science, programming) better than I can. It's going to break down for a lot more people. We need to find identity and self-worth in other things that AI can't eclipse. For me, I turn to the fact that God has seen fit to adopt me into a relationship with him, through Jesus ... something that AI certainly can't take away. I recommend Jesus to everyone, but to be sure many people will continue reject him and need to find something else for self-worth and meaning when AI takes their jobs.
