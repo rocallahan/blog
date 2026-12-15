@@ -604,6 +604,8 @@ rr 14.3%, no-rr 0.21%"><title>1 test
 rr 14.3%, no-rr 0.21%</title></circle></svg>
 
 There's a substantial number of tests that only reproduce with one method or the other, and the reproduction rates don't look very correlated.
+
+When rr chaos mode reproduces (non-timeout) test failures, is it reproducing the same test failures as without rr? The answer seems to be yes. I asked Opus 5.5 to analyze the logs for the tests that had non-timeout test failures both with and without rr, and it concluded "So for 95 of the 98 tests, rr reproduces what is plausibly the same bug seen natively, and in 85% the failure point matches exactly."
  
 My conclusion is that rr chaos mode works pretty well and is worth trying in a long-ish running campaign to reproduce flaky tests. Of course, in some sense this is only one data point.
 
